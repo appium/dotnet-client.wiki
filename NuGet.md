@@ -1,6 +1,6 @@
 ## NuGet
 
-NuGet Package: [](http://www.nuget.org/packages/Appium.WebDriver/)
+NuGet Package: [http://www.nuget.org/packages/Appium.WebDriver/](http://www.nuget.org/packages/Appium.WebDriver/)
 
 Dependencies:
 
