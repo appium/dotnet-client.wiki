@@ -18,7 +18,8 @@ namespace AppiumDriverDemo
 			capabilities.SetCapability("deviceName", "Ansroid Emulator");
 			capabilities.SetCapability("platformName", "Android");
 			capabilities.SetCapability("app", "<Path to your app>");
-			driver = new AndroidDriver<AppiumWebElement>(new Uri("http://127.0.0.1:4723/wd/hub"), capabilities);		
+			driver = new AndroidDriver<AppiumWebElement>(
+new Uri("http://127.0.0.1:4723/wd/hub"), capabilities);		
 		}
 
 		[TestFixtureTearDown]
