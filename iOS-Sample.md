@@ -21,14 +21,16 @@ namespace IosSampmle
 		[TestFixtureSetUp]
 		public void BeforeAll(){
 		     DesiredCapabilities capabilities = new DesiredCapabilities();
-		     capabilities.SetCapability(MobileCapabilityType.PlatformVersion, "8.0");
-		     capabilities.SetCapability(MobileCapabilityType.DeviceName, "iPhone Simulator");
-		     capabilities.SetCapability(MobileCapabilityType.App, <path to your app>);
+		     capabilities.SetCapability(MobileCapabilityType.
+                                PlatformVersion, "8.0");
+		     capabilities.SetCapability(MobileCapabilityType.
+                                DeviceName, "iPhone Simulator");
+		     capabilities.SetCapability(MobileCapabilityType.App, 
+                                <path to your app>);
 
                      driver = new IOSDriver<IOSElement>(
                                new Uri("http://127.0.0.1:4723/wd/hub"), 
-                                 capabilities);	
-		     driver.Manage().Timeouts().ImplicitlyWait(Env.IMPLICIT_TIMEOUT_SEC);
+                                 capabilities);
 		}
 
 
@@ -36,10 +38,13 @@ namespace IosSampmle
 		public void ComputeSumTestCase ()
 		{
 			// compute and check the sum
-			driver.FindElementByAccessibilityId ("ComputeSumButton").Click ();
+			driver.FindElementByAccessibilityId ("ComputeSumButton").
+                          Click ();
 			Thread.Sleep (1000);
 
-			IOSElement sumEl = driver.FindElementByIosUIAutomation (".elements().withName(\"Answer\")");
+			IOSElement sumEl = driver.
+                             FindElementByIosUIAutomation (
+                                ".elements().withName(\"Answer\")");
 			int sumOut = Convert.ToInt32 (sumEl.Text);
 			Assert.AreEqual (sumIn, sumOut);
 		}
