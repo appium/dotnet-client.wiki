@@ -6,3 +6,5 @@ all the functionalities of the regular driver, but add Appium specific methods o
 [- NuGet](https://github.com/appium/appium-dotnet-driver/wiki/NuGet)
 
 [- Get Started!](https://github.com/appium/appium-dotnet-driver/wiki/Get-Started!)
+
+      [Android Sample](https://github.com/appium/appium-dotnet-driver/wiki/Android-Sample)
