@@ -4,4 +4,5 @@ This driver is an extension of the [Selenium](http://docs.seleniumhq.org/) C# cl
 all the functionalities of the regular driver, but add Appium specific methods on top of this.
 
 [- NuGet](https://github.com/appium/appium-dotnet-driver/wiki/NuGet)
+
 [- Get Started!](https://github.com/appium/appium-dotnet-driver/wiki/Get-Started!)
