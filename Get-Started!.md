@@ -9,3 +9,5 @@
 
 [Touch action samples](https://github.com/appium/appium-dotnet-driver/wiki/Touch-action-samples)
 
+[Page objects](https://github.com/appium/appium-dotnet-driver/wiki/Page-objects)
+
