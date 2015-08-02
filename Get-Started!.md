@@ -7,3 +7,5 @@
 
 [iOS Samples](https://github.com/appium/appium-dotnet-driver/wiki/iOS-Sample)
 
+[Touch action samples](https://github.com/appium/appium-dotnet-driver/wiki/Touch-action-samples)
+
