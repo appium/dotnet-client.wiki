@@ -34,7 +34,8 @@ namespace AppiumDriverDemo
 		{
 			// Using appium extension methods
 			AppiumWebElement el = driver.
-                          FindElementsByAndroidUIAutomator ("new UiSelector().enabled(true)");
+                          FindElementsByAndroidUIAutomator (
+                            "new UiSelector().enabled(true)");
 			el.SendKeys ("abc");
 			Assert.AreEqual (el.Text, "abc");
 		}
