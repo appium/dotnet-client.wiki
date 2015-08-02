@@ -1,1 +1,4 @@
-Welcome to the appium-dotnet-driver wiki!
+# Welcome to the appium-dotnet-driver wiki!
+
+This driver is an extension of the [Selenium](http://docs.seleniumhq.org/) C# client. It has 
+all the functionalities of the regular driver, but add Appium specific methods on top of this.
