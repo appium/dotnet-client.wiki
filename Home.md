@@ -10,3 +10,5 @@ all the functionalities of the regular driver, but add Appium specific methods o
   - [Android Sample](https://github.com/appium/appium-dotnet-driver/wiki/Android-Sample)
 
   - [iOS Samples](https://github.com/appium/appium-dotnet-driver/wiki/iOS-Sample)
+
+  - [Touch action samples](https://github.com/appium/appium-dotnet-driver/wiki/Touch-action-samples)
