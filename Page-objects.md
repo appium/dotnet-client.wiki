@@ -135,10 +135,15 @@ AppiumPageObjectMemberDecorator(timeSpan ));
 ### What fields and properties are populated: 
 
 If there is a single element then __IWebElement__ and __IMobileElement<>__ are available. The list of __IMobileElement<>__ parameters is below:
+
                     - IWebElement
+
                     - RemoteWebElement
+
                     - AppiumWebElement
+
                     - AndroidElement
+
                     - IOSElement
 
 If there is a list of elements then __IList<>__ with same parameters is can be populated.
