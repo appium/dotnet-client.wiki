@@ -261,7 +261,7 @@ TimeSpan newTime = new TimeSpan(0, 0, 0, 20, 500);
 duration.WaitingDuration = newTime; //and here we go!
 ```
 
-### If there is need to use oginal element
+### If there is need to use original element
 There is no problem to get and use the target instance of __IWebElement__ subclass from __IList__ field/property. What about a single element field or property? At this case you are free to do the following for your purposes:
 
 ```c#
