@@ -262,7 +262,7 @@ duration.WaitingDuration = newTime; //and here we go!
 ```
 
 ### If there is need to use oginal element
-There is no problem to get and use the target instance of __IWebElement__ subclass from __IList__ field/property. What about a single element field or broperty? At this case you are free to do the following for your purposes:
+There is no problem to get and use the target instance of __IWebElement__ subclass from __IList__ field/property. What about a single element field or property? At this case you are free to do the following for your purposes:
 
 ```c#
 using OpenQA.Selenium.Support.PageObjects;
