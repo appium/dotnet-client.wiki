@@ -53,7 +53,7 @@ A single element property:
 using OpenQA.Selenium.Support.PageObjects;
 ...
 
-[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]]
+[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]
 private IWebElement TargetElement
 {
        set; get;
@@ -68,7 +68,7 @@ using OpenQA.Selenium.Appium.Interfaces;
 using OpenQA.Selenium.Appium;
 ...
 
-[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]]
+[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]
 private IMobileElement<AppiumWebElement> TargetElement
 {
        set; get;
@@ -81,7 +81,7 @@ A list of elements property:
 using OpenQA.Selenium.Support.PageObjects;
 ...
 
-[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]]
+[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]
 private IList<IWebElement> TargetElements
 {
        set; get;
@@ -96,7 +96,7 @@ using OpenQA.Selenium.Appium.Interfaces;
 using OpenQA.Selenium.Appium;
 ...
 
-[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]]
+[FindsBy(How = How.ClassName, Using = "theClassOfAnElement")]
 private IList<AppiumWebElement> TargetElement
 {
        set; get;
