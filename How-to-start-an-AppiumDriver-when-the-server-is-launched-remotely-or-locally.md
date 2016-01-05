@@ -31,12 +31,9 @@ using OpenQA.Selenium.Appium.iOS;
 ...
 
 DesiredCapabilities capabilities = new DesiredCapabilities();
-capabilities.SetCapability(MobileCapabilityType.
-                                PlatformVersion, "8.0");
-capabilities.SetCapability(MobileCapabilityType.
-                                DeviceName, "iPhone Simulator");
-capabilities.SetCapability(MobileCapabilityType.App, 
-                                <path to your app>);
+capabilities.SetCapability(MobileCapabilityType.PlatformVersion, "8.0");
+capabilities.SetCapability(MobileCapabilityType.DeviceName, "iPhone Simulator");
+capabilities.SetCapability(MobileCapabilityType.App, <path to your app>);
 AppiumDriver<IOSElement> drive = new IOSDriver<IOSElement>(
                                new Uri("http://127.0.0.1:4723/wd/hub"), 
                                  capabilities);
