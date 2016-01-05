@@ -1,0 +1,1 @@
+It is not a big deal to start an AppiumDriver using the URL to the Appium server launched remotely/locally.
