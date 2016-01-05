@@ -3,6 +3,7 @@
  the ports are defaulted to Appium values, and the driver does not know how to start the Appium on its own.
 - To use the Appium methods on Element, you need to specify the parameter of `AppiumDriver` or its subclasses.
 
+[Let's get it started!](https://github.com/appium/appium-dotnet-driver/wiki/Let's-get-it-started!)
 [Android Sample](https://github.com/appium/appium-dotnet-driver/wiki/Android-Sample)
 
 [iOS Samples](https://github.com/appium/appium-dotnet-driver/wiki/iOS-Sample)
