@@ -34,7 +34,7 @@ __Requirements(!!!)__:
 
 OR
 
-- please set up the __NODE_BINARY_PATH__ environmental variable. Here should a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [NSolod](https://nodesource.com/products/nsolid) and so on) node.js is requred. Also it is possible to define the path to not default __appium.js__ via __APPIUM_BINARY_PATH__ environmental variable. 
+- please set up the __NODE_BINARY_PATH__ environmental variable. Here should a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [NSolod](https://nodesource.com/products/nsolid) and so on) node.js is required. Also it is possible to define the path to not default __appium.js__ via __APPIUM_BINARY_PATH__ environmental variable. 
 
 It is possible to perform this usecase programmatically this way:
 
