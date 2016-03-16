@@ -166,6 +166,10 @@ AndroidDriver<AppiumWebElement> driver = new AndroidDriver<AppiumWebElement>
 (service.getUrl(), clientCapabilities);
 ```
 
+The full list of capabilities is described here: https://github.com/appium/appium/blob/master/docs/en/writing-running-appium/caps.md. There are three classes that help to define values of capabilities:
+**OpenQA.Selenium.Appium.Enums.remote.MobileCapabilityType**
+**OpenQA.Selenium.Appium.Enums.AndroidMobileCapabilityType**
+**OpenQA.Selenium.Appium.Enums.IOSMobileCapabilityType**
 ### If it needs to override the default file path to _node.js executable_ and/or the path to _appium.js file_ then
 
 ```c#
