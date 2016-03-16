@@ -38,3 +38,10 @@ AppiumDriver<IOSElement> drive = new IOSDriver<IOSElement>(
                                new Uri("http://127.0.0.1:4723/wd/hub"), 
                                  capabilities);
 ```
+
+# Capabilities
+
+The full list of capabilities is described here: https://github.com/appium/appium/blob/master/docs/en/writing-running-appium/caps.md. There are three classes that help to define values of capabilities:
+**OpenQA.Selenium.Appium.Enums.remote.MobileCapabilityType**
+**OpenQA.Selenium.Appium.Enums.AndroidMobileCapabilityType**
+**OpenQA.Selenium.Appium.Enums.IOSMobileCapabilityType**
