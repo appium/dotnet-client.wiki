@@ -123,9 +123,48 @@ Actual server flags are listed [here](http://appium.io/slate/en/master/?ruby#app
 
 - _OpenQA.Selenium.Appium.Service.Options.GeneralOptionList_ - here are common server options
 - _OpenQA.Selenium.Appium.Service.Options.AndroidOptionList_ - here are Android-specific server options
--  _OpenQA.Selenium.Appium.Service.Options.IOSOptionList_ - here are iOS-specific server options
+- _OpenQA.Selenium.Appium.Service.Options.IOSOptionList_ - here are iOS-specific server options
 
 Boolean arguments have no parameters. Other server flags require not empty string values.
+
+### Also it is possible to define default capabilities 
+
+This feature is compatible with Appium node server v >= 1.5.x. t is possible to do something like that: 
+
+
+```с#
+DesiredCapabilities serverCapabilities = new DesiredCapabilities();
+//the filling of server default capabilities is going below
+
+DesiredCapabilities clientCapabilities = new DesiredCapabilities();
+//the filling of server default capabilities is going below
+
+OptionCollector argCollector = new OptionCollector().AddCapabilities(serverCapabilities);
+AppiumServiceBuilder builder = new AppiumServiceBuilder().WithArguments(argCollector);
+AppiumLocalService service = builder.WithArguments(args).Build();
+```
+
+then
+
+```C#
+AndroidDriver<AppiumWebElement> driver = new AndroidDriver<AppiumWebElement>
+(service, clientCapabilities);
+```
+
+or 
+
+```C#
+AndroidDriver<AppiumWebElement> driver = new AndroidDriver<AppiumWebElement>
+(builder, clientCapabilities);
+```
+
+or 
+
+```C#
+service.Start();
+AndroidDriver<AppiumWebElement> driver = new AndroidDriver<AppiumWebElement>
+(service.getUrl(), clientCapabilities);
+```
 
 ### If it needs to override the default file path to _node.js executable_ and/or the path to _appium.js file_ then
 
