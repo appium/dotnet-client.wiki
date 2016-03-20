@@ -34,7 +34,7 @@ __Requirements(!!!)__:
 
 OR
 
-- please set up the __NODE_BINARY_PATH__ environmental variable. Here should a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [NSolod](https://nodesource.com/products/nsolid) and so on) node.js is required. Also it is possible to define the path to not default __appium.js__ via __APPIUM_BINARY_PATH__ environmental variable. 
+- please set up the __NODE_BINARY_PATH__ environmental variable. Here should a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [NSolod](https://nodesource.com/products/nsolid) and so on) node.js is required. Also it is possible to define the path to not default __appium.js or main.js__ via __APPIUM_BINARY_PATH__ environmental variable. 
 
 It is possible to perform this usecase programmatically this way:
 
@@ -44,7 +44,7 @@ using System;
 ...
 
 Environment.SetEnvironmentVariable(AppiumServiceConstants.NodeBinaryPath, "the full path to node.js executable file");
-Environment.SetEnvironmentVariable(AppiumServiceConstants.AppiumBinaryPath, "the full path to appium.js");
+Environment.SetEnvironmentVariable(AppiumServiceConstants.AppiumBinaryPath, "the full path to appium.js or main.js");
 AppiumLocalService service = AppiumLocalService.BuildDefaultService();
 service.Start();
  ...
@@ -170,14 +170,14 @@ The full list of capabilities is described here: https://github.com/appium/appiu
 **OpenQA.Selenium.Appium.Enums.remote.MobileCapabilityType**
 **OpenQA.Selenium.Appium.Enums.AndroidMobileCapabilityType**
 **OpenQA.Selenium.Appium.Enums.IOSMobileCapabilityType**
-### If it needs to override the default file path to _node.js executable_ and/or the path to _appium.js file_ then
+### If it needs to override the default file path to _node.js executable_ and/or the path to _appium.js or main.js_ then
 
 ```c#
 using OpenQA.Selenium.Appium.Service;
 ...
 
 AppiumLocalService service = new AppiumServiceBuilder().
-WithAppiumJS(new FileInfo("the path to the desired appium.js")).
+WithAppiumJS(new FileInfo("the path to the desired appium.js or main.js")).
 UsingDriverExecutable("the path to the desired node.js executable file").Build();
 service.Start();
  ...
