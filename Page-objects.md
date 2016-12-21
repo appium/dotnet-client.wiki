@@ -111,7 +111,7 @@ using OpenQA.Selenium.Support.PageObjects;
 ...
 
 PageObject screenOrPage = new PageObject();
-ISearcContext context;
+ISearchContext context;
 ...
 PageFactory.InitElements(context, screenOrPage , new AppiumPageObjectMemberDecorator());
 ```
@@ -124,7 +124,7 @@ using OpenQA.Selenium.Support.PageObjects;
 ...
 
 PageObject screenOrPage = new PageObject();
-ISearcContext context;
+ISearchContext context;
 TimeOutDuration timeSpan = new TimeOutDuration(new TimeSpan(0, 0, 0, 5, 0)); //time 
 //of the waiting for elements in general
 ...
@@ -166,7 +166,7 @@ using OpenQA.Selenium.Support.PageObjects;
 [FindsByAndroidUIAutomator(Accesibility = "The accessibility id of the Android native element")] 
 //this locator will be used for an Android native content
 [FindsBySelendroid(ID = "The selendroid mode element Id")]
-IWebElenent target;
+IWebElement target;
 
 //the same is available for lists and element/list properties.
 ```
@@ -183,7 +183,7 @@ using OpenQA.Selenium.Support.PageObjects;
 [FindsByIOSUIAutomation(Id = "The id of the iOS native element", Priority = 2)] 
 //and so on
 //The "Priority" property defines a queue of the using of the locator to find elements 
-IWebElenent target;
+IWebElement target;
 
 ```
 
@@ -202,7 +202,7 @@ using OpenQA.Selenium.Support.PageObjects;
 [FindsByIOSUIAutomation(Name = "The name of the iOS native element", Priority = 1)] 
 [FindsByIOSUIAutomation(Id = "The id of the iOS native element", Priority = 2)] 
 //and so on
-IWebElenent target;
+IWebElement target;
 
 ```
 
@@ -223,7 +223,7 @@ using OpenQA.Selenium.Support.PageObjects;
 [FindsByIOSUIAutomation(Name = "The name of the iOS native element", Priority = 1)] 
 [FindsByIOSUIAutomation(ID = "The id of the iOS native element", Priority = 2)] 
 //and so on
-IWebElenent target;
+IWebElement target;
 
 ```
 
@@ -237,7 +237,7 @@ using OpenQA.Selenium.Support.PageObjects;
 [WithTimeSpan(Seconds = 15)]
 [FindsBy(How = How.Id, Using = "TargetID")] 
 //and so on
-IWebElenent target;
+IWebElement target;
 
 ```
 
@@ -249,7 +249,7 @@ using OpenQA.Selenium.Support.PageObjects;
 ...
 
 PageObject screenOrPage = new PageObject();
-ISearcContext context;
+ISearchContext context;
 TimeOutDuration duration = new TimeOutDuration(new TimeSpan(0, 0, 0, 5, 0)); //time 
 //of the waiting for elements in general
 ...
@@ -271,7 +271,7 @@ using OpenQA.Selenium.Internal;
 
 [FindsBy(How = How.Id, Using = "TargetID")] 
 //and so on
-IWebElenent target;
+IWebElement target;
 
 ...
 IWebElement original = ((IWrapsElement) target).WrappedElement;
