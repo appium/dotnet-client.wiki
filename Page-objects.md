@@ -163,7 +163,7 @@ using OpenQA.Selenium.Support.PageObjects;
 //or mobile browser/webview
 [FindsByIOSUIAutomation(Name = "The name of the iOS native element")] //this locator will be used
 //for an iOS native content
-[FindsByAndroidUIAutomator(Accesibility = "The accessibility id of the Android native element")] 
+[FindsByAndroidUIAutomator(Accessibility = "The accessibility id of the Android native element")] 
 //this locator will be used for an Android native content
 [FindsBySelendroid(ID = "The selendroid mode element Id")]
 IWebElement target;
