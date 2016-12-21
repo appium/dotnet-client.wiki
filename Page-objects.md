@@ -129,7 +129,7 @@ TimeOutDuration timeSpan = new TimeOutDuration(new TimeSpan(0, 0, 0, 5, 0)); //t
 //of the waiting for elements in general
 ...
 PageFactory.InitElements(context, screenOrPage , new 
-AppiumPageObjectMemberDecorator(timeSpan ));
+AppiumPageObjectMemberDecorator(timeSpan));
 ```
 
 ### What fields and properties are populated: 
