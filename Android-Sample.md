@@ -11,7 +11,7 @@ namespace AppiumDriverDemo
 	{
 		private AppiumDriver<AppiumWebElement> driver;
 
-		[TestFixtureSetUp]
+		[SetUp]
 		public void beforeAll(){
 			DesiredCapabilities capabilities = new DesiredCapabilities();
 
@@ -23,7 +23,7 @@ namespace AppiumDriverDemo
                                capabilities);		
 		}
 
-		[TestFixtureTearDown]
+		[TearDown]
 		public void afterAll(){
 			// shutdown
 			driver.Quit();
