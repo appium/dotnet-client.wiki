@@ -17,4 +17,4 @@ all the functionalities of the regular driver, but add Appium specific methods o
 
   - [Page objects](https://github.com/appium/appium-dotnet-driver/wiki/Page-objects)
 
-  - [All samples](https://github.com/appium/sample-code/tree/master/sample-code/examples/dotnet/AppiumDotNetSample)
+  - [All samples](https://github.com/appium/appium-dotnet-driver/tree/master/test/integration)
