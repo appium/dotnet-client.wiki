@@ -15,9 +15,8 @@ all the functionalities of the regular driver, but add Appium-specific methods o
 
   - [Page objects](https://github.com/appium/dotnet-client/wiki/Page-objects)
 
-  - [All samples](https://github.com/appium/dotnet-client/tree/master/test/integration)
-[- V4 examples]
+  - [V4 examples](https://github.com/appium/dotnet-client/tree/master/test/integration)
 
-  - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample-%E2%80%90-V4)
+   - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample-%E2%80%90-V4)
 
-  - [iOS Samples](https://github.com/appium/dotnet-client/wiki/iOS-Sample)
+   - [iOS Samples](https://github.com/appium/dotnet-client/wiki/iOS-Sample)
