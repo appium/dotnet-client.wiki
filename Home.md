@@ -11,12 +11,13 @@ all the functionalities of the regular driver, but add Appium-specific methods o
 
   - [Migration to Appium-2.x](https://github.com/appium/dotnet-client/wiki/Migration-to-Appium-2.x)
 
-  - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample)
-
-  - [iOS Samples](https://github.com/appium/dotnet-client/wiki/iOS-Sample)
-
   - [Touch action samples](https://github.com/appium/dotnet-client/wiki/Touch-action-samples)
 
   - [Page objects](https://github.com/appium/dotnet-client/wiki/Page-objects)
 
   - [All samples](https://github.com/appium/dotnet-client/tree/master/test/integration)
+[- V4 examples]
+
+  - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample)
+
+  - [iOS Samples](https://github.com/appium/dotnet-client/wiki/iOS-Sample)
