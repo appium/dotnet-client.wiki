@@ -13,9 +13,10 @@ all the functionalities of the regular driver, but add Appium-specific methods o
 
   - [Touch action samples](https://github.com/appium/dotnet-client/wiki/Touch-action-samples)
 
-  - [Page objects](https://github.com/appium/dotnet-client/wiki/Page-objects)
 
-  [- V4 examples](https://github.com/appium/dotnet-client/tree/master/test/integration)
+  [- V4 examples](https://github.com/appium/dotnet-client/tree/v4/test/integration)
+
+   - [Page objects](https://github.com/appium/dotnet-client/wiki/Page-objects)
 
    - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample-%E2%80%90-V4)
 
