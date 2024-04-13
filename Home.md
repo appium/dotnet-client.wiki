@@ -7,7 +7,7 @@ all the functionalities of the regular driver, but add Appium-specific methods o
 
 [- Get Started!](https://github.com/appium/dotnet-client/wiki/Get-Started!)
 
-  - [Let's get it started!](https://github.com/appium/dotnet-client/wiki/Let's-get-it-started!)
+  - [Let's start!](https://github.com/appium/dotnet-client/wiki/Let's-get-it-started!)
 
   - [Migration to Appium-2.x](https://github.com/appium/dotnet-client/wiki/Migration-to-Appium-2.x)
 
@@ -16,7 +16,7 @@ all the functionalities of the regular driver, but add Appium-specific methods o
 
   [- V4 examples](https://github.com/appium/dotnet-client/tree/v4/test/integration)
 
-   - [Page objects](https://github.com/appium/dotnet-client/wiki/Page-objects)
+   - [Page objects (Deprecated)](https://github.com/appium/dotnet-client/wiki/Page-objects)
 
    - [Android Sample](https://github.com/appium/dotnet-client/wiki/Android-Sample-%E2%80%90-V4)
 
