@@ -10,7 +10,7 @@ For this reason, increasing the timeout value when working with mobile sessions 
 ### General Usage Example
 When initializing an AndroidDriver, you can specify a custom command timeout by passing it as a parameter during the driver's instantiation. Here’s a relevant example:
 ```C#
-private readonly TimeSpan _initTimeoutSec = TimeSpan.FromSeconds(5);
+private readonly TimeSpan _initTimeoutSec = TimeSpan.FromSeconds(600.0);
 _driver = new AndroidDriver(serverUri, capabilities, _initTimeoutSec);
 ```
 
