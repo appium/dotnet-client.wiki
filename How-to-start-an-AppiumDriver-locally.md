@@ -61,7 +61,6 @@ service.Start();
 service.Dispose();
 ``` 
 
-
 ## If there should be non default parameters specified then 
 
 ### If non localhost IP address is required then
