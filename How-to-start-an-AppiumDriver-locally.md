@@ -1,7 +1,7 @@
 # Requirements
 - Installed Node.js.
-
-- At least appium dotnet-client 6.0.0 installed via __npm__. 
+- At least Appium v2.0.0 via __npm__.
+- At least appium dotnet-client (Appium.WebDriver) 6.0.0 installed via __dotnet__. 
 
 # Which capabilities these features provide
 
