@@ -5,7 +5,7 @@
 
 # Capabilities for Local Appium Node Server Setup
 
-There are abilities and options of the starting of a local Appium node server. End users are free to launch a local Appium node server and open their app for the further testing the following way:
+There are abilities and options for starting a local Appium node server. End users can start a local Appium node server and launch their app for testing as follows:
 
 ```c#
 var driverOptions = new AppiumOptions()
