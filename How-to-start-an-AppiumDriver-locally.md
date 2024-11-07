@@ -17,7 +17,7 @@ var driverOptions = new AppiumOptions()
     App = "your App"
 };
 
-// you can add additional Appium option (optional), e.g.:
+// Add an optional Appium parameter, e.g., `newCommandTimeout.`
 driverOptions.AddAdditionalAppiumOption("appium:newCommandTimeout", 180);
 
 driver = new AndroidDriver(service.ServiceUrl, driverOptions, TimeSpan.FromSeconds(180));
