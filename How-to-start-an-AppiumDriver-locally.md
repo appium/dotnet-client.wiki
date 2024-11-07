@@ -3,7 +3,7 @@
 - At least Appium 2.0.0 installed via __npm__.
 - At least appium-dotnet-client (Appium.WebDriver) 6.0.0 installed via __dotnet__ (nuget). 
 
-# Which capabilities these features provide
+# Capabilities for Local Appium Node Server Setup
 
 There are abilities and options of the starting of a local Appium node server. End users are free to launch a local Appium node server and open their app for the further testing the following way:
 
