@@ -61,9 +61,9 @@ service.Start();
 service.Dispose();
 ``` 
 
-## If there should be non default parameters specified then 
+## Using Custom Parameters.
 
-### If non localhost IP address is required then
+### If a non-localhost IP address is required then
 
 ```c#
 using OpenQA.Selenium.Appium.Service;
