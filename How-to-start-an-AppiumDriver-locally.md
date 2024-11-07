@@ -174,7 +174,7 @@ service.Start();
 AndroidDriver driver = new AndroidDriver(service.getUrl(), clientCapabilities);
 ```
 
-The full list of capabilities is described here: [caps.md](https://github.com/appium/appium/blob/c8d63532b82256ac8214aee9cf78c00d23f23177/packages/appium/docs/en/guides/caps.md?plain=1#L4). There are three classes that help to define values of capabilities:
+The full list of capabilities is described here: [caps.md](https://github.com/appium/appium/blob/master/packages/appium/docs/en/guides/caps.md?plain=1). three classes help to define the values of capabilities:
 **OpenQA.Selenium.Appium.Enums.remote.MobileCapabilityType**
 **OpenQA.Selenium.Appium.Enums.AndroidMobileCapabilityType**
 **OpenQA.Selenium.Appium.Enums.IOSMobileCapabilityType**
