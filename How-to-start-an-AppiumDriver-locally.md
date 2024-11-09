@@ -1,5 +1,5 @@
 # Requirements
-- Installed Node.js.
+- Installed Node.js and jdk.
 - At least Appium 2.0.0 installed via __npm__.
 - At least appium-dotnet-client (Appium.WebDriver) 6.0.0 installed via __dotnet__ (nuget). 
 Environmental variables:
@@ -81,7 +81,7 @@ service.Start();
 service.Dispose();
 ``` 
 
-## Using Custom Parameters.
+## Using Custom Parameters
 
 ### If a non-localhost IP address is required then
 
