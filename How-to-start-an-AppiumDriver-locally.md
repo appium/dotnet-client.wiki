@@ -2,6 +2,49 @@
 - Installed Node.js.
 - At least Appium 2.0.0 installed via __npm__.
 - At least appium-dotnet-client (Appium.WebDriver) 6.0.0 installed via __dotnet__ (nuget). 
+Environmental variables:
+- __node.js__:
+set up the  environment variable __NODE_BINARY_PATH__ or __NODE_HOME__, and its value as well i.e., C:\Program Files\nodejs\node.exe
+
+(!) Here should be a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [N|Solid](https://nodesource.com/products/nsolid) and so on) node.js is required. 
+
+- __JDK__:
+set up variable with name __JAVA_HOME__ and value e.g., C:\Program Files\Java\jdk-23\
+
+- __Android Studio__:
+set up variable with name __ANDROID_HOME__ and Value C:\Users\username\AppData\Local\Android\Sdk.
+Additionally, add the path to the .\tools and .\platform-tools folders. 
+
+- __appium.js or main.js__:
+set up variable with name __APPIUM_BINARY_PATH__ __or__ __APPIUM_HOME__ and value e.g., C:\Users\username\AppData\Roaming\npm\node_modules\appium\build\lib\main.js
+
+- __PATH__ variable configuration:
+C:\Program Files\nodejs\
+C:\Program Files\Java\jdk-23\bin __or__ %JAVA_HOME%\bin
+C:\Users\username\AppData\Roaming\npm
+C:\Users\username\AppData\Local\Android\Sdk\tools __or__ %ANDROID_HOME%\tools 
+C:\Users\username\AppData\Local\Android\Sdk\platform-tools __or__ ANDROID_HOME%\platform-tools
+
+It is possible to perform this usecase programmatically this way:
+
+```c#
+using OpenQA.Selenium.Appium.Service;
+using System;
+...
+
+Environment.SetEnvironmentVariable(AppiumServiceConstants.NodeBinaryPath, "the full path to node.js executable file");
+Environment.SetEnvironmentVariable(AppiumServiceConstants.AppiumBinaryPath, "the full path to appium.js or main.js");
+
+AppiumLocalService service = AppiumServiceBuilder().Build();
+service.Start();
+ ...
+service.Dispose();
+``` 
+Also, you can add all variables using terminal. E.g., for Windows:
+```cmd
+set ANDROID_HOME=C:\Users\username\AppData\Local\Android\Sdk
+set PATH=%PATH%;%ANDROID_HOME%\tools;%ANDROID_HOME%\platform-tools
+``` 
 
 # Capabilities for Local Appium Node Server Setup
 
@@ -33,29 +76,6 @@ using OpenQA.Selenium.Appium.Service;
 ...
 
 AppiumLocalService service = new AppiumServiceBuilder().Build();
-service.Start();
- ...
-service.Dispose();
-``` 
-
-__Requirements(!!!)__:
-- make sure that the path to node.js is defined at the __PATH__ environmental variable and there is an Appium server instance installed via _NPM_
-
-OR
-
-- please set up the __NODE_BINARY_PATH__ environmental variable. Here should a full path to the node.js executable file.  This usecase is very useful for platforms which differ from Windows. There are possible unpredictable issues related to user's environmental settings. Also it is useful then the instance of non-default (it is not defined at the PATH, it is the another node.js modification such as [N|Solid](https://nodesource.com/products/nsolid) and so on) node.js is required. Also it is possible to define the path to not default __appium.js or main.js__ via __APPIUM_BINARY_PATH__ environmental variable. 
-
-It is possible to perform this usecase programmatically this way:
-
-```c#
-using OpenQA.Selenium.Appium.Service;
-using System;
-...
-
-Environment.SetEnvironmentVariable(AppiumServiceConstants.NodeBinaryPath, "the full path to node.js executable file");
-Environment.SetEnvironmentVariable(AppiumServiceConstants.AppiumBinaryPath, "the full path to appium.js or main.js");
-
-AppiumLocalService service = AppiumServiceBuilder().Build();
 service.Start();
  ...
 service.Dispose();
