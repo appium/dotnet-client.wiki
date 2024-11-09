@@ -196,28 +196,28 @@ service.Dispose();
  
 # How to create an AndroidDriver instance
 
-The common constructors are still available 
+Driver constructors to initialize a new instance of the AndroidDriver:
 
 ```c#
-public AndroidDriver(Uri remoteAddress, ICapabilities appiumOptions, TimeSpan commandTimeout)
+// commandExecutor is an object which executes commands for the driver;
+// driverOptions is an object containing the Appium options;
+public AndroidDriver(ICommandExecutor commandExecutor, DriverOptions driverOptions)
+public AndroidDriver(DriverOptions driverOptions)
 
-public AndroidDriver(Uri remoteAddress, ICapabilities appiumOptions)
-``` 
+// commandTimeout is the maximum amount of time to wait for each command;
+public AndroidDriver(DriverOptions driverOptions, TimeSpan commandTimeout)
 
-There are new constructors:
+// builder is an object containing settings of the Appium local service which is going to be started;
+public AndroidDriver(AppiumServiceBuilder builder, DriverOptions driverOptions)
+public AndroidDriver(AppiumServiceBuilder builder, DriverOptions driverOptions, TimeSpan commandTimeout)
 
-```c#
-public AndroidDriver(AppiumLocalService service, ICapabilities appiumOptions, TimeSpan commandTimeout)
+// remoteAddress is an URI containing the address of the WebDriver remote server (e.g. http://127.0.0.1:4723);
+public AndroidDriver(Uri remoteAddress, DriverOptions driverOptions, TimeSpan commandTimeout)
+public AndroidDriver(Uri remoteAddress, DriverOptions driverOptions)
 
-public AndroidDriver(AppiumLocalService service, ICapabilities appiumOptions)
-
-public AndroidDriver(AppiumServiceBuilder builder, ICapabilities appiumOptions, TimeSpan commandTimeout)
-
-public AndroidDriver(AppiumServiceBuilder builder, ICapabilities appiumOptions)
-
-public AndroidDriver(ICapabilities appiumOptions, TimeSpan commandTimeout)
-
-public AndroidDriver(ICapabilities appiumOptions)
+// service is the specified Appium local service;
+public AndroidDriver(AppiumLocalService service, DriverOptions driverOptions)
+public AndroidDriver(AppiumLocalService service, DriverOptions driverOptions, TimeSpan commandTimeout)
 ``` 
 
 An instance of __AppiumLocalService__ which has passed through constructors will be stopped when
