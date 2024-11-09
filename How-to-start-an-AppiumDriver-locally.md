@@ -236,5 +236,3 @@ If there is need to keep the service alive during a long time then something lik
   new IOSDriver(service.ServiceUrl, capabilities, commandTimeout)
 ``` 
 
-# The known issue
-
